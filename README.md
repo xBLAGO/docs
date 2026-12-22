@@ -1,20 +1,34 @@
-# BLAGO: A Decentralized Protocol for a World of Value
+# BLAGO · We are all neighbours on Earth
 
-## Our Mission
+[По-русски](README.ru.md) · [Explore BLAGO](https://xblago.space/en/) · [Try the example](https://xblago.space/en/#demo) · [Suggest a shared project](https://github.com/xBLAGO/docs/issues/new?template=idea-en.md)
 
-We are building a new economic and social model based on trust, value, and mutual support. BLAGO is a DePIN (Decentralized Physical Infrastructure Network) where the infrastructure is not servers, but a network of trust between verified human beings.
+**What could we do together that none of us could do alone?** BLAGO is a project to build a decentralised community of equals across languages and borders. Our long-term goal is a society where everyone can meet their basic needs, contribute freely and have a say in how we care for one another and the Earth.
 
-Our goal is to create a system where anyone can have their real-world needs met, funded by a global community that believes in their mission, and where reputation (`GOOD`) is the most valuable asset.
+We want to test how far people can organise everyday life without money changing hands. Each person can ask for help, including those who have nothing to offer today. Neither wealth nor past contributions should buy authority or priority.
 
-## Core Principles
+## From a single need to something we share
 
-*   **Proof-of-Personhood:** Every key participant is a verified human, leveraging technologies like World ID.
-*   **Decentralized Economy:** Built on the Solana blockchain for speed, security, and scalability.
-*   **Real-World Value:** The system allows tokenizing real-world assets (`ASSET_NFT`) and financing real-world needs (`NEED_NFT`).
-*   **Open & Transparent:** Our code, governance, and operations are open to the community.
+Imagine a parent learning to fix a bicycle. A mechanic in another country offers to record a short lesson. A bilingual volunteer adapts it for a local group. People in that group set up a shared workbench and add what they learn to the guide. The next family can start with the lesson, the tools and someone to ask. This is a proposed example.
 
-## Join Us
+A personal AI assistant could help people plan a task, notice recurring needs and find others who welcome a question. People would decide which knowledge to share, how to use common resources and how to change the rules. Communities could compare results and reuse one another’s work.
 
-This is just the beginning. We are looking for developers, visionaries, and believers to help us build this new world.
+| What a person says | What follows |
+| --- | --- |
+| “I can translate.” | A skill alone gives no permission to contact them. |
+| “You can ask me about translating repair guides.” | A revocable invitation to ask within that scope. |
+| “I can translate this page on Saturday.” | An agreement about this particular task. |
+| “The guide is ready and we tried it.” | A result to check with the people involved, including the effort it took. |
 
-**The world changes with every act of good. Let's build it together.**
+**How would we know it helped?** Ask whose needs were met, who was left out, what time and materials were used and who carried the workload. Include the cost of the technology. An unsuccessful attempt belongs in the record too.
+
+## What you can try today
+
+- The [public demo](https://xblago.space/en/#demo) uses a fictional bicycle request and a scripted reply. It does not contact anyone, collect offers or run a live AI model.
+- [Personal assistant research](https://github.com/xBLAGO/space/issues/60) and [cooperation experiments](https://github.com/xBLAGO/space/pull/62) use test cases. The global network and collective governance are goals. There is no public launch or fundraising offer here.
+- [Share a hypothetical example or objection](https://github.com/xBLAGO/docs/issues/new?template=idea-en.md). GitHub issues are public. Leave out personal stories that could identify anyone, contact details and financial information.
+
+## Where the idea began
+
+Roman Maloev described the vision in an [essay on Medium in December 2021](https://xblago.medium.com/blago-meta-space-a5094eafde76). Explore the [publication archive](https://medium.com/@xblago), [Well-being environment](https://telegra.ph/Well-being-environment-02-24) and the [development repository](https://github.com/xBLAGO/space).
+
+The [earlier whitepaper](whitepaper.md) preserves a historical token and governance proposal. Its roadmap and investment language do not describe the current project.
