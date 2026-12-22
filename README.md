@@ -27,6 +27,17 @@ A personal AI assistant could help people plan a task, notice recurring needs an
 - [Personal assistant research](https://github.com/xBLAGO/space/issues/60) and [cooperation experiments](https://github.com/xBLAGO/space/pull/62) use test cases. The global network and collective governance are goals. There is no public launch or fundraising offer here.
 - [Share a hypothetical example or objection](https://github.com/xBLAGO/docs/issues/new?template=idea-en.md). GitHub issues are public. Leave out personal stories that could identify anyone, contact details and financial information.
 
+## Follow development
+
+| What would you like to explore? | Where to start |
+| --- | --- |
+| How the assistant helps someone return to a goal | [Journal, plan and Today view](https://github.com/xBLAGO/space/pull/63) |
+| What the assistant could remember with permission | [Proposal for memory across conversations](https://github.com/xBLAGO/space/issues/65) |
+| How the bicycle example works | [Website source and tests](https://github.com/xBLAGO/web2#readme) |
+| How the experimental branches fit together | [Branch map and instructions to update it](https://github.com/xBLAGO/space/pull/58) |
+
+Development branches contain experiments. Check the [code on main](https://github.com/xBLAGO/space/tree/main) to see what the default branch includes.
+
 ## Where the idea began
 
 Roman Maloev described the vision in an [essay on Medium in December 2021](https://xblago.medium.com/blago-meta-space-a5094eafde76). Explore the [publication archive](https://medium.com/@xblago), [Well-being environment](https://telegra.ph/Well-being-environment-02-24) and the [development repository](https://github.com/xBLAGO/space).
