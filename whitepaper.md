@@ -1,5 +1,7 @@
 # BLAGO: The Whitepaper v1.0
 
+> **Historical proposal.** This draft records an earlier approach to tokens, governance and launch plans. It does not describe a live service, current voting rights or an investment offer. See [BLAGO today](README.md) or [БЛАГО сегодня](README.ru.md) for the current vision.
+
 ## Abstract
 
 BLAGO is a DePIN (Decentralized Physical Infrastructure Network) built on the Solana blockchain, designed to create a global, trust-based economy. Our infrastructure is a network of verified human beings who collaborate to meet real-world needs. We leverage a unique four-token economic model to translate reputation and real-world value into a transparent, self-governing ecosystem, accessible through a Telegram Mini App.
