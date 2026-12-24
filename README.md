@@ -21,6 +21,8 @@ A personal AI assistant could help people plan a task, notice recurring needs an
 
 **How would we know it helped?** Ask whose needs were met, who was left out, what time and materials were used and who carried the workload. Include the cost of the technology. An unsuccessful attempt belongs in the record too.
 
+**[Human–AI symbiosis](symbiosis.md)** begins with everyone’s right to say “I see it differently.” The person chooses the goal, the assistant helps test assumptions and those affected help judge the outcome.
+
 ## What you can try today
 
 - The [public demo](https://xblago.space/en/#demo) uses a fictional bicycle request and a scripted reply. It does not contact anyone, collect offers or run a live AI model.
