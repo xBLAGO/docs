@@ -32,3 +32,7 @@
 В декабре 2021 года Роман Малоев описал замысел в [эссе на Medium](https://xblago.medium.com/blago-meta-space-a5094eafde76). Дальнейшее развитие идеи можно проследить в [архиве публикаций](https://medium.com/@xblago), статье [Well-being environment](https://telegra.ph/Well-being-environment-02-24) и [репозитории разработки](https://github.com/xBLAGO/space).
 
 [Ранняя версия White Paper](whitepaper.md) сохранена для истории. Описанные в ней токены, права голоса и сроки запуска относятся к прежнему предложению.
+
+## Диалоги БЛАГО
+
+[Избранные разговоры Романа Малоева с ChatGPT](dialogues/README.md) показывают, как рождаются принципы проекта. Первый выпуск — [«Что значит быть светлым?»](dialogues/001-being-yourself.md)
