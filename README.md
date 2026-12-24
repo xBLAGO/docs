@@ -32,3 +32,7 @@ A personal AI assistant could help people plan a task, notice recurring needs an
 Roman Maloev described the vision in an [essay on Medium in December 2021](https://xblago.medium.com/blago-meta-space-a5094eafde76). Explore the [publication archive](https://medium.com/@xblago), [Well-being environment](https://telegra.ph/Well-being-environment-02-24) and the [development repository](https://github.com/xBLAGO/space).
 
 The [earlier whitepaper](whitepaper.md) preserves a historical token and governance proposal. Its roadmap and investment language do not describe the current project.
+
+## BLAGO dialogues
+
+[Selected conversations between Roman Maloev and ChatGPT](dialogues/README.md) trace the thinking behind the project. The [first conversation](dialogues/001-being-yourself.md) explores the freedom to be yourself and the right to change your mind. The excerpts are in Russian.
