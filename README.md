@@ -6,6 +6,12 @@
 
 We want to test how far people can organise everyday life without money changing hands. Each person can ask for help, including those who have nothing to offer today. Neither wealth nor past contributions should buy authority or priority.
 
+## Being yourself and giving others the same freedom
+
+We want everyone to be able to express who they are without fear of judgement. For one person, freedom means changing careers. For another, it means trying something new and deciding that once was enough. Each of us can decide what is enough and change our mind. A community can offer time, tools and encouragement. A personal AI assistant can listen and ask whether help is welcome.
+
+[Five freedoms, knowing what is enough and trust in a personal assistant](principles.md)
+
 ## From a single need to something we share
 
 Imagine a parent learning to fix a bicycle. A mechanic in another country offers to record a short lesson. A bilingual volunteer adapts it for a local group. People in that group set up a shared workbench and add what they learn to the guide. The next family can start with the lesson, the tools and someone to ask. This is a proposed example.
